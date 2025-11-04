@@ -1,0 +1,20 @@
+{'subject': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'}
+{'subject': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'}
+{'subject': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'}
+{'file': '/tmp/memtrace.so'}
+{'file': '/var/log/xdev'}
+{'subject': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'}
+{'file': '/var/log/wdev'}
+{'file': '/var/log/mail'}
+{'file': '/var/log/xdev'}
+{'netflow': '128.55.12.110:45668->161.116.88.72:80'}
+{'subject': '/home/admin/clean (deleted) /home/admin/clean'}
+{'subject': '/home/admin/profile /home/admin/profile'}
+{'file': '/dev/glx_alsa_675'}
+{'file': '/home/admin/profile'}
+{'file': '/home/admin/profile'}
+{'subject': '/var/log/mail'}
+{'subject': '/home/admin/clean'
+{'netflow': '141.43.176.203:80'}
+{'netflow': '149.52.198.23:80'}
+{'netflow': '128.55.12.110:45668->161.116.88.72:80'}

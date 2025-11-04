@@ -1,0 +1,22 @@
+{'subject': 'None nginx'}
+{'netflow': '128.55.12.73:38265->200.36.109.214:80'}
+{'netflow': '128.55.12.73:80->81.49.200.166:44623'}
+{'netflow': '128.55.12.73:19857->139.123.0.113:80'}
+{'netflow': '128.55.12.73:17330->61.167.39.128:80'}
+{'subject': 'None vUgefal'}
+{'file': '/tmp/vUgefal'}
+{'netflow': '128.55.12.73:80->25.159.96.207:58625'}
+{'netflow': '128.55.12.73:49722->76.56.184.25:80'}
+{'netflow': '128.55.12.73:27115->155.162.39.48:80'}
+{'file': '/tmp/pEja72mA'}
+{'subject': 'None sshd'}
+{'subject': 'None pEja72mA'}
+{'subject': 'None sshd'}
+{'netflow': '128.55.12.73:63341->53.158.101.118:80'}
+{'file': 'None'}
+{'subject': 'None test'}
+{'netflow': '128.55.12.73:34345->192.113.144.28:80'}
+{'file': '/tmp/test'}
+{'file':'/etc/passwd'}
+{'netflow':'78.205.235.65:80'}
+{'file':'/tmp/done.so'}
