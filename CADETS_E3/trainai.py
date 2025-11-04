@@ -29,7 +29,6 @@ formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s', datef
 file_handler.setFormatter(formatter)
 logger.addHandler(file_handler)
 
-openai.api_key = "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"
 def chat(prompt, context):
     response = openai.ChatCompletion.create(
         model="gpt-3.5-turbo",
@@ -87,7 +86,6 @@ def train(lossr,train_data,
             #     t=node.split(',')
             #     # 提取节点路径和权重
             #     node_path = t[0].strip().replace("(", "").strip().strip("'")
-            #     weight = float(t[1].replace(")", "").strip().strip("'"))
             #     nodes_dict[node_path] = weight#所有节点的权重，但是不是边的顺序
             # src_dst_dict[key[0]]=nodes_dict
         # print(nodes_list)

@@ -29,7 +29,6 @@ formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s', datef
 file_handler.setFormatter(formatter)
 logger.addHandler(file_handler)
 
-# openai.api_key = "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"
 def chat(prompt, context):
     response = openai.ChatCompletion.create(
         model="gpt-3.5-turbo",
